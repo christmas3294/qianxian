@@ -1,0 +1,2991 @@
+{
+  "taser_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "taser_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "taser_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_far_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "trachelium_bolt": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hunting_rifle_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hunting_rifle_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hunting_rifle_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hunting_rifle_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hunting_rifle_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_79_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_79_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_79_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_79_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_79_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sks_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sks_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sks_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sks_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sks_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sks_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "homemade_shotgun_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "homemade_shotgun_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "homemade_shotgun_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "homemade_shotgun_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "homemade_shotgun_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "homemade_shotgun_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_47_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_47_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_47_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_47_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_47_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_47_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_47_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_47_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "devotion_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "devotion_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "devotion_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "devotion_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "devotion_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "devotion_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpg_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpg_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpg_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpg_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpg_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_4_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_4_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_4_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_4_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_4_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_4_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_4_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_4_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "aa_12_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "aa_12_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "aa_12_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "aa_12_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "aa_12_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "aa_12_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bocek_zoom_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bocek_zoom_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bocek_shatter_cap_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bocek_shatter_cap_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bocek_pull_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bocek_pull_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hk_416_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hk_416_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hk_416_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hk_416_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hk_416_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hk_416_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hk_416_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hk_416_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpk_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpk_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpk_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpk_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpk_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "rpk_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ntw_20_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ntw_20_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ntw_20_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ntw_20_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ntw_20_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ntw_20_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ntw_20_bolt": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_far_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vector_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "minigun_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "minigun_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "minigun_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "minigun_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "minigun_rot": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "minigun_overheat": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_far_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_14_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_charge_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_charge_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_charge_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_charge_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_charge": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "sentinel_bolt": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_60_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_60_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_60_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_60_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_60_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_60_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_far_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "svd_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_98b_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_98b_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_98b_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_98b_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_98b_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_98b_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_98b_bolt": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "marlin_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "marlin_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "marlin_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "marlin_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "marlin_loop": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "marlin_prepare": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "marlin_end": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "marlin_bolt": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_870_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_870_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_870_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_870_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_870_prepare_load": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_870_loop": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_870_bolt": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "glock_17_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "glock_17_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "glock_17_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "glock_17_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "glock_17_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "glock_17_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mp_443_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mp_443_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_1911_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_1911_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_1911_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m_1911_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "qbz_95_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "qbz_95_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "qbz_95_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "qbz_95_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "qbz_95_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "qbz_95_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "qbz_95_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "qbz_95_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_bolt": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_loop": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_prepare": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "k_98_end": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_bolt": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_loop": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_prepare": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_prepare_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mosin_nagant_end": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "javelin_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "javelin_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "javelin_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "javelin_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "javelin_lock": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "javelin_lockon": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_fire_1p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_fire_3p_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_far_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_veryfar_s": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_reload_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ak_12_reload_empty": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bullet_supply": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "shock": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "electric": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "triggerclick": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "hit": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "targetdown": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "indication": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "indication_vehicle": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "jump": {
+    "sounds": [
+      {
+        "name": "superbwarfare:jump",
+        "stream": false
+      }
+    ]
+  },
+  "doublejump": {
+    "sounds": [
+      {
+        "name": "superbwarfare:doublejump",
+        "stream": false
+      }
+    ]
+  },
+  "explosion_close": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "explosion_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "explosion_very_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "explosion_water": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "ouch": {
+    "sounds": [
+      {
+        "name": "superbwarfare:ouch",
+        "stream": false
+      }
+    ]
+  },
+  "step": {
+    "sounds": [
+      {
+        "name": "superbwarfare:step1",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:step2",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:step3",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:step4",
+        "stream": false
+      }
+    ]
+  },
+  "growl": {
+    "sounds": [
+      {
+        "name": "superbwarfare:growl",
+        "stream": false
+      }
+    ]
+  },
+  "idle": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:hengheng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:yarimasune",
+        "stream": false
+      }
+    ]
+  },
+  "land": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "headshot": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mortar_fire": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mortar_distant": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mortar_load": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "firerate": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "adjust_fov": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_42_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_42_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_42_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "mk_42_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "cannon_reload": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "cannon_zoom_in": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "cannon_zoom_out": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "drone_sound": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "grenade_throw": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "grenade_pull": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "heng": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "edit_mode": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "edit": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "shell_casing_normal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "shell_casing_shotgun": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "shell_casing_50cal": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "huge_explosion_close": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "huge_explosion_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "huge_explosion_very_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      },
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "open": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "charge_rifle_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "charge_rifle_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "charge_rifle_fire_boom_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "charge_rifle_fire_boom_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "annihilator_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "annihilator_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "annihilator_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "annihilator_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "annihilator_reload": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "boat_engine": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "vehicle_strike": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m2_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m2_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m2_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "m2_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "wheel_chair_engine": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "wheel_chair_jump": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "radar_search_start": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "radar_search_idle": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "radar_search_end": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "helicopter_engine_start": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "helicopter_engine": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "helicopter_engine_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "heli_cannon_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "heli_cannon_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "heli_cannon_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "heli_cannon_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "heli_rocket_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "heli_rocket_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "into_cannon": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "into_missile": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "missile_reload": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "low_health": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "no_health": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "locking_warning": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "locked_warning": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "missile_warning": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "decoy_reload": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "decoy_fire": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_loop": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_prepare_load": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_end": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_fire_1p_charge": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_fire_3p_charge": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_far_charge": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "secondary_cataclysm_veryfar_charge": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "lunge_mine_growl": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "lav_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "lav_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "lav_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "lav_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "lav_engine": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "lav_engine_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "coax_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "bmp_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bmp_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bmp_engine": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "bmp_engine_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng"
+      }
+    ]
+  },
+  "bmp_missile_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bmp_missile_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bmp_missile_reload": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "bmp_step": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "wheel_step": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "laser_tower_shoot": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "yx_100_reload": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "yx_100_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "yx_100_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "yx_100_far": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "yx_100_veryfar": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "turret_turn": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "c4_beep": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "c4_final": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "c4_throw": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "c4_detonator_click": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "prism_fire_1p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "prism_fire_3p": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "prism_fire_1p_2": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "prism_fire_3p_2": {
+    "sounds": [
+      {
+        "name": "superbwarfare:heng",
+        "stream": false
+      }
+    ]
+  },
+  "alert": {
+    "sounds": [
+      {
+        "name": "superbwarfare:alert",
+        "stream": false
+      }
+    ]
+  }
+}
